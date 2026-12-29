@@ -1,3 +1,4 @@
 .env
 整理报告.md
 __pycache__/
+.vscode/
